@@ -297,7 +297,7 @@
   <section class="panel-section" id="about" style="margin-top:8px;">
     <div class="panel-head"><span><span class="idx">00</span> — About</span></div>
     <p class="about-block">
-      I'm a Computer Science graduate of St. Cloud State University (May 2026) with experience across <strong>AI model evaluation</strong>, <strong>software development</strong>, and <strong>technical support</strong>. I built and tested classification models in Python, Flask, and TensorFlow during a software engineering internship, and I've evaluated AI-generated content professionally on a contract basis since late 2025. I was recognized as St. Cloud State University's Best Senator for campus leadership. Outside of contract work, I design and run my own self-hosted automation pipelines end to end, debugging the infrastructure as much as the logic.
+      I'm a Computer Science graduate of St. Cloud State University (May 2026) with experience across <strong>AI model evaluation</strong>, <strong>software development</strong>, and <strong>technical support</strong>. I built and tested classification models in Python, Flask, and TensorFlow during a software engineering internship, and I've evaluated AI-generated content professionally on a contract basis since late 2025. I was recognized as St. Cloud State University's Best Senator for campus leadership. Outside of contract work, I design and build my own self-hosted automation pipelines end to end, debugging the infrastructure as much as the logic.
     </p>
 
     <div class="skills-group">
@@ -429,34 +429,46 @@
       <button class="card-trigger" aria-expanded="false">
         <div class="card-top">
           <div class="card-title-row"><span class="chevron">▸</span><div><div class="card-title">GhostByte</div><div class="card-sub">Automated faceless YouTube Shorts pipeline · Personal Project, Apr 2026</div></div></div>
-          <span class="status-tag live">Live</span>
+          <span class="status-tag archived">Not running</span>
         </div>
         <div class="card-body">A fully automated content pipeline — no manual step after setup — built and run on a <strong>self-hosted n8n instance</strong>.</div>
       </button>
       <div class="card-detail"><div class="card-detail-inner"><ul>
-        <li><strong>Pipeline:</strong> Google Gemini generates scripts, Edge TTS narrates, Pexels supplies stock footage, FFmpeg assembles the video, and the YouTube Data API publishes it — all triggered on a schedule with zero manual steps.</li>
+        <li><strong>Pipeline:</strong> Google Gemini generates scripts, the Mac's built-in voice narrates, Pexels supplies stock footage, FFmpeg assembles the video, and the YouTube Data API publishes it — all triggered on a schedule with no manual steps.</li>
         <li><strong>Infra:</strong> Self-hosted n8n running in Docker on an Intel Mac (macOS Ventura).</li>
-        <li><strong>Debugging solved:</strong> Required <code>NODE_FUNCTION_ALLOW_BUILTIN=crypto</code> to enable HMAC signing inside n8n Function nodes; switched to n8n's <code>filesystem-v2</code> storage format for reliable video handling; added logic to strip markdown code fences from Gemini's JSON responses before parsing.</li>
-        <li><strong>Live channel:</strong> <a href="https://www.youtube.com/@GhostByte-c5q/shorts" target="_blank" rel="noopener">youtube.com/@GhostByte-c5q/shorts</a></li>
+        <li><strong>Debugging solved:</strong> Switched to n8n's <code>filesystem-v2</code> storage format for reliable video handling; added logic to strip markdown code fences from Gemini's JSON responses before parsing.</li>
+        <li><strong>Posted Shorts:</strong> <a href="https://www.youtube.com/@GhostByte-c5q/shorts" target="_blank" rel="noopener">youtube.com/@GhostByte-c5q/shorts</a></li>
       </ul></div>
-      <div class="stack" style="padding:0 22px 20px;"><span>n8n</span><span>Docker</span><span>Gemini API</span><span>Edge TTS</span><span>FFmpeg</span><span>YouTube Data API</span></div>
+      <div class="stack" style="padding:0 22px 20px;"><span>n8n</span><span>Docker</span><span>Gemini API</span><span>FFmpeg</span><span>YouTube Data API</span></div>
       </div>
+    </div>
+
+    <div class="card" data-open="false">
+      <button class="card-trigger" aria-expanded="false">
+        <div class="card-top">
+          <div class="card-title-row"><span class="chevron">▸</span><div><div class="card-title">Procurement assistant</div><div class="card-sub">Built with two partners</div></div></div>
+        </div>
+        <div class="card-body">A procurement assistant that works over email.</div>
+      </button>
+      <div class="card-detail"><div class="card-detail-inner"><ul>
+        <li>I'm building it with two partners. The code is private.</li>
+      </ul></div></div>
     </div>
 
     <div class="card muted" data-open="false">
       <button class="card-trigger" aria-expanded="false">
         <div class="card-top">
           <div class="card-title-row"><span class="chevron">▸</span><div><div class="card-title">AI_Khan_BOT</div><div class="card-sub">Personal automation project — Binance.US trading signals · May 2026</div></div></div>
-          <span class="status-tag archived">Personal project</span>
+          <span class="status-tag archived">Not running</span>
         </div>
         <div class="card-body">A webhook-driven signal bot exploring event-driven architecture, running on the same self-hosted stack as GhostByte.</div>
       </button>
       <div class="card-detail"><div class="card-detail-inner"><ul>
         <li><strong>Signal source:</strong> TradingView Pine Script strategy combining RSI and EMA crossover signals.</li>
         <li><strong>Data flow:</strong> ngrok tunnels TradingView webhook alerts to the local n8n instance, which validates the signal and triggers trade logic via the Binance.US API.</li>
-        <li><strong>Alerts:</strong> A Telegram bot (AI_Khan_BOT) sends real-time trade notifications.</li>
-        <li><strong>Markets monitored:</strong> BTCUSDT, ETHUSDT, SOLUSDT, XRPUSDT.</li>
-        <li>Built to explore webhook architecture and exchange API integration — not run as a live financial product.</li>
+        <li><strong>Alerts:</strong> Built to send trade notifications through a Telegram bot (AI_Khan_BOT).</li>
+        <li><strong>Markets covered:</strong> BTCUSDT, ETHUSDT, SOLUSDT, XRPUSDT.</li>
+        <li>Built to explore webhook architecture and exchange API integration — not run as a live financial product. It isn't running at the moment.</li>
       </ul></div>
       <div class="stack" style="padding:0 22px 20px;"><span>n8n</span><span>TradingView / Pine Script</span><span>ngrok</span><span>Binance.US API</span><span>Telegram Bot API</span></div>
       </div>
@@ -613,7 +625,7 @@
 
         <div class="log-row" data-open="false">
           <button class="log-trigger" aria-expanded="false">
-            <span class="log-date">2025–26</span>
+            <span class="log-date">2024–25</span>
             <span class="log-cat leadership">LEADERSHIP</span>
             <span class="log-title-block"><span class="log-check">✓</span> <span class="log-title">Senator of the Year</span><div class="log-issuer">SGA, St. Cloud State University</div></span>
             <span class="log-chevron">▸</span>
@@ -660,7 +672,6 @@
       <li><span class="tag">GITHUB</span> <a href="https://github.com/MohammadSameerKhan" target="_blank" rel="noopener">github.com/MohammadSameerKhan</a></li>
       <li><span class="tag">LINKEDIN</span> <a href="https://www.linkedin.com/in/mohammad-khan8/" target="_blank" rel="noopener">linkedin.com/in/mohammad-khan8</a></li>
       <li><span class="tag">EMAIL</span> <a href="mailto:mohammad.sameer.8.khan@gmail.com">mohammad.sameer.8.khan@gmail.com</a></li>
-      <li><span class="tag">PHONE</span> <a href="tel:+13205576688">+1 (320) 557-6688</a></li>
       <li><span class="tag">RESUME</span> <a href="Mohammad_Sameer_Khan_Resume.pdf" target="_blank" rel="noopener">Download PDF →</a></li>
     </ul>
   </div>
